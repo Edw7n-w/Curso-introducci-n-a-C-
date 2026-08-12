@@ -1,2 +1,2 @@
-# Curso-introducci-n-a-C-
+# Curso-introduccion-a-C++-
 Todas las soluciones del curso de OmegaUp
